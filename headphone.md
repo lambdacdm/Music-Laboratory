@@ -72,6 +72,7 @@
 ## 测试工具
 * [专业HIFI耳机测试工具视频](https://www.bilibili.com/video/BV1dJ411W7Rd/)
 * [Headphone test online](https://webcammictest.com/headphones/)
+* [Sound Test (left & right)](https://www.onlinemictest.com/sound-test/)
 
 # 声学校正（EQ调节）
 ## 频响曲线

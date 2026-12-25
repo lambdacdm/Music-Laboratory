@@ -62,7 +62,10 @@
 
 以下陈列着我不同时期的歌单(Spotify):
 
-* [往事如歌L](https://open.spotify.com/playlist/181QVLjxEsIhOthprD9X63?si=ca741e283e1f43de) 26 Feb 2025 - Now
+* [往事如歌F](https://open.spotify.com/playlist/7GPNtDoQEg1eF95hPy5T2z) 7 Sep 2026 - Now
+* [往事如歌T](https://open.spotify.com/playlist/7J0PjYeahLfKMVIrI4OTDI) 18 Mar 2026 - 6 Sep 2026
+* [往事如歌R](https://open.spotify.com/playlist/6PiQOY88dRCvKmBcMas0D4) 12 Oct 2025 - 17 Mar 2026
+* [往事如歌L](https://open.spotify.com/playlist/181QVLjxEsIhOthprD9X63?si=ca741e283e1f43de) 26 Feb 2025 - 11 Oct 2025
 * [往事如歌M](https://open.spotify.com/playlist/5sZC8kxpli9hMhscAUCvuB?si=41ad9e3d3f904e8a) 16 Sep 2024 - 25 Feb 2025
 * [往事如歌D](https://open.spotify.com/playlist/6PoEN68oFKEpqZcAgg9ggA?si=e495f01cc2da4742) 22 Sep 2023 - 13 Sep 2024
 * [往事如歌S](https://open.spotify.com/playlist/4PAxpABrtr7ZeTH4l0DbmY?si=3237d5ff80bc43af) 5 Aug 2023 - 16 Sep 2023

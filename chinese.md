@@ -32,6 +32,58 @@
 * **NO.9** 霍尊 / 卷珠帘 / 专辑：中国好歌曲 第一季 / 2014.1 / 风格：中国风
 * **NO.10** 苏紫旭&The Paramecia / [融解](http://music.163.com/song?id=507519914&userid=477097094) / 专辑：飞出迷楼 / 2017.10 / 风格：融合爵士 前卫摇滚
 
+# 2026 华语音乐推荐
+（完整歌单见 [Spotify 2026华语](https://open.spotify.com/playlist/0NvMIv28P4V61OToxBaBI1) / [B站 2026华语乐坛25首最佳歌曲](https://www.bilibili.com/video/BV1AzU5zXEWc)）
+
+### 独立音乐
+* 张醒婵 / [小女孩](https://open.spotify.com/track/1OtMn4DHCmzPLuG46uzIDf) / 专辑：手接我的回旋镖 / 2026
+* Helena Gao / [lao shi](https://open.spotify.com/track/1h8ptS30RnAMi6pk5bbSlP) / 专辑：gao dan dan / 2026
+* 汪川 / [秋千](https://open.spotify.com/track/7JaJ5lBDpZ16qnTs1sfQUD) / 专辑：天使音樂 / 2026
+* Sleep Leaps 碎梦飞跃 / [Drowning Girl](https://open.spotify.com/track/4v5Nj5CTvNI5HEfSqpRRSa) / 专辑：外面是夏天 / 2026
+* No.006, NoJoke, Htet / [ou4d.ao1b](https://open.spotify.com/track/6ke4DpdXaDAjrn0tAl2y0G) / 专辑：003 / 2026
+* 我是機車少女 / [猜拳 (R.P.S)](https://open.spotify.com/track/5xGmuDmj54mDKCLHqRL2y4) / 专辑：Fighter / 2026
+* The Cheers Cheers / [Before Long](https://open.spotify.com/track/7rF40ePx8iLjJM3IGX2kmd) / 专辑：Clove / 2026
+* DOUDOU / [忘记了也没关系](https://open.spotify.com/track/12UDtVTMaSUExpGQTArrqd) / 单曲：忘记了也没关系 (动画《记忆管理局》主题曲) / 2026
+* Otay:onii / [No Talent](https://open.spotify.com/track/5Vm0uw8Cv3uqUSFkBvVAt9) / 专辑：Love Is In The Shit / 2026
+* 臥軌的火車Railway Suicide Train / [米飯 （after a meal）](https://open.spotify.com/track/3sDP0Dp9XhPThuhuVethnh) / 专辑：音樂也要再重來 / 2026
+* Yu Su / [Foundry](https://open.spotify.com/track/0OFx2GTUHYkT575CD3uuen) / 单曲：Foundry / 2026
+* Chinese American Bear / [Turn Up The Radio (把收音机开大点)](https://open.spotify.com/track/0HJA1W44U1CjqKZurnyV3K) / 专辑：Dim Sum & Then Some / 2026
+
+<!-- 2026华语歌单其余10首独立备选：
+* 破地獄, 謝明諺 / [Atata Naraka](https://open.spotify.com/track/33nLqSjuS0Am437Fc8MYBi) / 专辑：Post Purgatory / 2026
+* 反返 / [刺客](https://open.spotify.com/track/38QqY92wvnCk9I75JkYm8T) / 专辑：痛/快 / 2026
+* 鼠鼠鼠 / [新世纪噪音老鼠](https://open.spotify.com/track/6d0KDikMhxHGEHsJBRdenP) / 专辑：where is my mice? / 2026
+* 莉莉与蓝色漩涡 / [可以给我一支薄荷味的香烟吗？](https://open.spotify.com/track/64N2rnNKSAM33jKMnR9Orj) / 专辑：分离的预感 / 2026
+* Lucid Express / [Something Blue](https://open.spotify.com/track/0eC5DI6DHdKNl6gCZR1HEO) / 专辑：Instant Comfort / 2026
+* 陳靜琳 / [怪自己](https://open.spotify.com/track/1Xpa3UgQW4BdA7PnS5DQ7q) / 专辑：哪天的形狀（One day, I） / 2026
+* Xiaofan 孫曉凡 / [Not grand love](https://open.spotify.com/track/3E1bDBM7uTQHWVSuX2NEzI) / 单曲：Not grand love / 2026
+* 雲端司機 CLOUDRIVER / [Sit Down n' Hesitate](https://open.spotify.com/track/3v4vu7EDc9OeWzjrAGzpXH) / 专辑：1997 / 2026
+* 劣 / [感觉至上](https://open.spotify.com/track/096ekuQ8n5aaLHpPajMkbl) / 专辑：垃圾场 / 2026
+* 2z2 / [DIVA](https://open.spotify.com/track/0ilfsMSZMm4dY4G1I37Ozn) / 专辑：HUMAN = FLOWER* / 2026 -->
+
+### 主流音乐
+* 周杰倫 / [女兒殿下](https://open.spotify.com/track/2JkXcH32yqklFi6mzW2TGK) / 专辑：太陽之子 / 2026
+* 曾軼可 / [害羞的侵略](https://open.spotify.com/track/3UVl2BmVyjCJYCwGX9fy5J) / 专辑：害羞的侵略 / SHY ATTACK / 2026
+* HYUKOH, 竇靖童 / [Janga](https://open.spotify.com/track/72XNKRKzrhDYHO33hXiGcE) / 专辑：33 / 2026
+
+# 2025 华语音乐推荐
+（完整歌单见 [Spotify 2025华语](https://open.spotify.com/playlist/4baupkip9NDC4b7s5y0Smr) / [B站 2025华语乐坛值得推荐的10首歌曲](https://www.bilibili.com/video/BV1YuvUB5EuB)）
+
+### 独立音乐
+* DOUDOU / [嗵嗵](https://open.spotify.com/track/2XP3hbbZKRhrlSBf8POjuA) / 单曲：嗵嗵 / 2025
+* DJ小女孩, eden2001 / [醉清风](https://open.spotify.com/track/2nkUml7xREiWco0j4w593J) / 专辑：节奏的主人 / 2025
+* 张醒婵 / [本该走神的](https://open.spotify.com/track/1f3e7GzowV1sScBLmmh3Eq) / 专辑：No，Now！ / 2025
+* 鄭宜農, Chunho / [留佇咱的血內底](https://open.spotify.com/track/7BwMUu6XIgXycP5RUbkRfA) / 专辑：圓缺 / 2025
+* Fayzz / [Hollow](https://open.spotify.com/track/04kawK2GrqdB5PzfzbRdZQ) / 专辑：Patch / 2025
+* 甜約翰 Sweet John / [追逐，然後跳舞](https://open.spotify.com/track/65rqskK41zn4IjMb7PKJaD) / 专辑：GOOD AFTERNIGHT / 2025
+* 祁紫檀 / [冰雪大世界](https://open.spotify.com/track/1bpDenXaDPrTJ4Z4SVvdYW) / 专辑：世界与孤独女王 / 2025
+* Little Hippo 小河马, Edine / [I'm In You](https://open.spotify.com/track/5ri6zvG2HOaRv3MQDB6pqR) / 单曲：I'm In You / 2025
+
+### 主流音乐
+* Lexie Liu / [X](https://open.spotify.com/track/6BBlYYRR4W2iaDqKJxOB1h) / 专辑：TEENAGE RAMBLE / 2025
+* 竇靖童, The Black Skirts / [Fruit Fly](https://open.spotify.com/track/3WjIpnd9sfMOiLNZ7rwcbE) / 单曲：Fruit Fly / 2025
+* FiFi Zhang / [All the Lights Are Coming Back to Me](https://open.spotify.com/track/0vwYvl1bfcOhuFNbBVtldT) / 专辑：FLEETING HEARTS / 2025
+
 # 2024 华语音乐推荐
 ### 独立音乐
 * DJ小女孩 / [为你修座坟](https://music.163.com/#/song?id=2651219789) / 专辑：节奏的奴隶 II / 2024.11

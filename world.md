@@ -24,12 +24,30 @@
 * Top Singles: [RYM](https://rateyourmusic.com/charts/top/single/2020s/) / [AOTY](https://www.albumoftheyear.org/ratings/users/singles/2020s/)
 
 ## 2025
-* Oklou / [family and friends](https://open.spotify.com/track/2z1RDRMFL2Vy4AfXCxCGzQ?si=72bb3f1a48d7487b) / 专辑：choke enough
+* Ethel Cain / [Tempest](https://open.spotify.com/track/0wUKbTfIFHLuWvIB0hg3af) / 专辑：Willoughby Tucker, I'll Always Love You
+* Oklou / [thank you for recording](https://open.spotify.com/track/6rZkRHWRA1B4tJM4LeyT82) / 专辑：choke enough
+* Andrea Laszlo De Simone / [Ricordo tattile](https://open.spotify.com/track/0v6fqGLJqwfhd1SZnZ47eg) / 专辑：Una Lunghissima Ombra
+* DJ小女孩, eden2001 / [醉清风](https://open.spotify.com/track/2nkUml7xREiWco0j4w593J) / 专辑：节奏的主人
+* Ninajirachi / [London Song](https://open.spotify.com/track/42a9PusvgFnyH0WgdCn6PV) / 专辑：I Love My Computer
+* Black Country, New Road / [Two Horses](https://open.spotify.com/track/0U8E6CEaYmRwpm2JOFCER5) / 专辑：Forever Howlong
+* Anna von Hausswolff / [Struggle with the Beast](https://open.spotify.com/track/2Z19DwRllkxjcaMZfAQrNI) / 专辑：ICONOCLASTS
+* Candelabro / [Cáliz](https://open.spotify.com/track/1VDsY42tNndWWs6EtgV56v) / 专辑：Deseo, Carne y Voluntad
+* Swans / [Red Yellow](https://open.spotify.com/track/2aRL4MQjSefZIWBmeW926k) / 专辑：Birthing
+* GOON / [Fine](https://open.spotify.com/track/71VKubOHwkOYY6nyGtMGZO) / 专辑：Dream 3
+
+<!-- * Oklou / [family and friends](https://open.spotify.com/track/2z1RDRMFL2Vy4AfXCxCGzQ?si=72bb3f1a48d7487b) / 专辑：choke enough
 * horsegiirL / [material hor$e](https://open.spotify.com/track/4OMRT2wSbKKZHRQjuJmV0q?si=472f32efcc604737) / 专辑：V.I.P. - Very Important Pony
 * FKA twigs / [Eusexua](https://open.spotify.com/track/64epDx3JBqZd9dpG9aiVpq?si=981ba9f3bcec40ff) / 专辑：EUSEXUA
 * Sharon Van Etten / [Live Forever](https://open.spotify.com/track/56D5iLqv8WVcQTvyL0N0ay?si=9fcd6c94245846c3) / 专辑：Sharon Van Etten & The Attachment Theory
 * 青葉市子 / [COLORATURA](https://open.spotify.com/track/5SCKeEcc8msC3pg2tNCc4A?si=cd216405020a4b1c) / 专辑：Luminescent Creatures
-* Saya Gray / [EXHAUST THE TOPIC](https://open.spotify.com/track/6mK1tNEFc23r92Aa663GRq?si=8770cb8668254282) / 专辑：SAYA
+* Saya Gray / [EXHAUST THE TOPIC](https://open.spotify.com/track/6mK1tNEFc23r92Aa663GRq?si=8770cb8668254282) / 专辑：SAYA -->
+
+更多见：
+* [我的2025推荐 Spotify歌单](https://open.spotify.com/playlist/0oOTWIagbNw7JFMXEXxGf0) / [B站 2025年度音乐 Top 10](https://www.bilibili.com/video/BV12Y6kBwEF3)
+* [我的2025年度清单 RYM](https://rateyourmusic.com/list/lxqd2021/2025/)
+* Top Albums: [RYM](https://rateyourmusic.com/charts/top/album/2025/) / [AOTY](https://www.albumoftheyear.org/ratings/user-highest-rated/2025/) / [Metacritic](https://www.metacritic.com/browse/albums/score/metascore/year/filtered?year_selected=2025&distribution=&sort=desc&view=detailed)
+* Top Songs: [RYM](https://rateyourmusic.com/charts/top/song/2025/)
+* Top Singles: [RYM](https://rateyourmusic.com/charts/top/single/2025/) / [AOTY](https://www.albumoftheyear.org/ratings/users/singles/2025/)
 
 ## 2024
 * 王若琳 / [There She Smiles (In a Memory)](https://open.spotify.com/track/3skGpSq2YA6RiLET89u9Hx?si=af8a650377b04c87) / 专辑：Hotel La Rut
